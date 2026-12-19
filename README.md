@@ -1,1 +1,1 @@
-https://vladt-uni.github.io/posmotri-v-okno-ad/
+https://github.com/VladT-uni/posmotri-v-okno-ad
